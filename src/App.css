@@ -1,0 +1,161 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: Georgia, 'Times New Roman', serif;
+  background: #f4efe6;
+  color: #30271f;
+}
+
+button {
+  font-family: inherit;
+}
+
+.app {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 24px;
+}
+
+.header {
+  text-align: center;
+  padding: 45px 20px;
+  background: linear-gradient(135deg, #321b2b, #583343);
+  color: #fff9ed;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(40, 20, 30, 0.18);
+}
+
+.header-icon {
+  display: inline-block;
+  font-size: 48px;
+  color: #d9b76e;
+}
+
+.subtitle {
+  color: #e3c98f;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.header h1 {
+  margin: 12px 0 0;
+  font-size: clamp(30px, 5vw, 46px);
+}
+
+.header h2 {
+  color: #e2bd75;
+  margin: 5px 0 15px;
+  font-size: 25px;
+}
+
+.description {
+  max-width: 580px;
+  margin: 0 auto 25px;
+  line-height: 1.6;
+  color: #f0e6d8;
+}
+
+.search-button {
+  padding: 14px 30px;
+  background: #d5b36c;
+  color: #321b2b;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.search-button:hover:not(:disabled) {
+  background: #f0d18c;
+  transform: translateY(-2px);
+}
+
+.search-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.status-message,
+.error-message {
+  margin: 22px 0;
+  padding: 14px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.status-message {
+  background: #e8dfcc;
+  color: #51391f;
+}
+
+.error-message {
+  background: #f8dddd;
+  color: #9b2020;
+}
+
+.catalog {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-top: 30px;
+  align-items: start;
+}
+
+.list-section,
+.details-section {
+  min-width: 0;
+  padding: 24px;
+  background: #e9dfce;
+  border-radius: 14px;
+}
+
+.list-section h2,
+.details-section h2 {
+  color: #51391f;
+  margin-top: 0;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #c7ad83;
+  font-size: 22px;
+}
+
+.empty-message {
+  line-height: 1.6;
+  color: #75634f;
+}
+
+.footer {
+  margin-top: 35px;
+  padding: 20px;
+  text-align: center;
+  color: #75634f;
+  font-size: 13px;
+  border-top: 1px solid #d8c8a8;
+}
+
+@media (max-width: 750px) {
+  .app {
+    padding: 15px;
+  }
+
+  .header {
+    padding: 35px 15px;
+  }
+
+  .catalog {
+    grid-template-columns: 1fr;
+  }
+
+  .book-item-button {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
